@@ -27,7 +27,7 @@ const router = Router();
 
 /**
  * @swagger
- * api/auth/register:
+ * /api/auth/register:
  *   post:
  *     summary: Register a new user
  *     description: Creates a new user account and sends an email verification OTP.
@@ -73,7 +73,7 @@ router.post(
 
 /**
  * @swagger
- * api/auth/verify-email:
+ * /api/auth/verify-email:
  *   post:
  *     summary: Verify email address
  *     description: Verifies the user's email using the OTP sent during registration.
@@ -117,7 +117,7 @@ router.post(
 
 /**
  * @swagger
- * api/auth/login:
+ * /api/auth/login:
  *   post:
  *     summary: Login user
  *     description: Authenticates the user and returns an access token while storing the refresh token in an HttpOnly cookie.
@@ -163,7 +163,7 @@ router.post(
 
 /**
  * @swagger
- * api/auth/refresh-token:
+ * /api/auth/refresh-token:
  *   post:
  *     summary: Refresh access token
  *     description: Uses the refresh token stored in an HttpOnly cookie. No request body is required.
@@ -189,7 +189,7 @@ router.post(
 
 /**
  * @swagger
- * api/auth/logout:
+ * /api/auth/logout:
  *   post:
  *     summary: Logout user
  *     description: Uses the refresh token stored in an HttpOnly cookie. No request body is required.
@@ -213,7 +213,7 @@ router.post(
 
 /**
  * @swagger
- * api/auth/forgot-password:
+ * /api/auth/forgot-password:
  *   post:
  *     summary: Forgot password
  *     description: Sends a password reset OTP to the registered email address.
@@ -252,7 +252,7 @@ router.post(
 
 /**
  * @swagger
- * api/auth/reset-password:
+ * /api/auth/reset-password:
  *   post:
  *     summary: Reset password
  *     description: Verifies the OTP and updates the user's password.
@@ -300,7 +300,7 @@ router.post(
 
 /**
  * @swagger
- * api/auth/resend-otp:
+ * /api/auth/resend-otp:
  *   post:
  *     summary: Resend OTP
  *     description: Sends a new OTP for email verification or password reset.

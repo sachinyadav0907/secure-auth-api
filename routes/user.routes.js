@@ -15,7 +15,7 @@ router.use(authenticate);
 
 /**
  * @swagger
- * api/users/profile:
+ * /api/users/profile:
  *   get:
  *     summary: Get user profile
  *     description: Returns the profile of the currently authenticated user.
@@ -48,7 +48,7 @@ router.get(
 
 /**
  * @swagger
- * api/users/profile:
+ * /api/users/profile:
  *   get:
  *     summary: Get user profile
  *     description: Returns the profile of the currently authenticated user.
@@ -81,7 +81,7 @@ router.patch(
 
 /**
  * @swagger
- * api/users/change-password:
+ * /api/users/change-password:
  *   patch:
  *     summary: Change password
  *     description: Changes the authenticated user's password and logs out all active sessions.
