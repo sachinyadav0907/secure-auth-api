@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64">
+  <rect width="64" height="64" rx="10" fill="#2563eb"/>
+  <text
+    x="50%"
+    y="55%"
+    text-anchor="middle"
+    font-size="34"
+    fill="white"
+    font-family="Arial"
+    font-weight="bold">
+    🔒
+  </text>
+</svg>
