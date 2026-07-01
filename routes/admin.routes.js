@@ -19,7 +19,7 @@ router.use(authorize);
 
 /**
  * @swagger
- * /admin/users:
+ * api/admin/users:
  *   get:
  *     summary: Get all users
  *     description: Returns a list of all registered users. Admin access only.
@@ -58,7 +58,7 @@ router.get(
 
 /**
  * @swagger
- * /admin/users/{id}:
+ * api/admin/users/{id}:
  *   get:
  *     summary: Get user by ID
  *     description: Returns a specific user's details. Admin access only.
@@ -90,7 +90,7 @@ router.get(
 
 /**
  * @swagger
- * /admin/users/{id}/role:
+ * api/admin/users/{id}/role:
  *   patch:
  *     summary: Update user role
  *     description: Changes the role of a user. Admin access only.
@@ -143,7 +143,7 @@ router.patch(
 
 /**
  * @swagger
- * /admin/users/{id}/block:
+ * api/admin/users/{id}/block:
  *   patch:
  *     summary: Block user
  *     description: Blocks a user from accessing the system. Admin access only.
@@ -180,7 +180,7 @@ router.patch(
 
 /**
  * @swagger
- * /admin/users/{id}/unblock:
+ * api/admin/users/{id}/unblock:
  *   patch:
  *     summary: Unblock user
  *     description: Restores access for a blocked user. Admin access only.
@@ -217,7 +217,7 @@ router.patch(
 
 /**
  * @swagger
- * /admin/users/{id}:
+ * api/admin/users/{id}:
  *   delete:
  *     summary: Delete user
  *     description: Permanently deletes a user account. Admin access only.

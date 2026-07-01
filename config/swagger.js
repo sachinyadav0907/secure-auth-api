@@ -7,7 +7,8 @@ const options = {
     info: {
       title: "Secure Authentication & Authorization API",
       version: "1.0.0",
-      description: `A secure REST API for authentication and user management built with Node.js, Express.js, and MongoDB.
+      description: `
+A secure REST API for authentication and user management built with Node.js, Express.js, and MongoDB.
 
 Features include:
 
@@ -19,12 +20,18 @@ Features include:
 • Role-Based Access Control (RBAC)
 • Input Validation
 • Rate Limiting
-• Swagger API Documentation`,
+• Swagger API Documentation
+
+Portfolio: https://sachin-dev-phi.vercel.app
+GitHub: https://github.com/sachinyadav0907
+LinkedIn: https://www.linkedin.com/in/sachinyadav0907
+`,
 
       contact: {
-    name: "Sachin",
-    email: "ysachin8600@gmail@gmail.com",
-},
+        name: "Sachin",
+        email: "ysachin8600@gmail.com",
+        url: "https://sachin-dev-phi.vercel.app",
+      },
 
       license: {
         name: "MIT",
@@ -58,10 +65,10 @@ Features include:
       },
     ],
 
-    // externalDocs: {
-    //   description: "GitHub Repository",
-    //   url: "https://github.com/your-username/your-repository",
-    // },
+    externalDocs: {
+      description: "GitHub Repository",
+      url: "https://github.com/sachinyadav0907/secure-auth-api",
+    },
 
     components: {
       securitySchemes: {
